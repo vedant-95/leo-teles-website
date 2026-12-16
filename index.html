@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Leo Teles, Psychedelic Guidance</title>
+<meta name="claude:search" content="A draft one-page website for a psychedelic guide, with sections for an introduction, an about-me story, a three-stage approach, common reasons people reach out, safety and ethics, and an invitation to book a discovery call. Warm ivory, sand and olive colors with elegant serif headings, portraits and soft nature photography. A simple personal practice or wellness coach landing page.">
+<meta name="description" content="Leo Teles, Psychedelic Guidance. A Journey Within: connection, awareness, transformation.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=DM+Sans:opsz,wght@9..40,400;9..40,500&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme:light;
+  --ivory:#F3EDE3; --sand:#D4C1AA; --olive:#777F63; --olive-deep:#596348; --olive-ink:#62694F;
+  --charcoal:#34342F; --terracotta:#A46D51; --blue:#A8BECF;
+  --serif:"Cormorant Garamond",Garamond,"Times New Roman",serif;
+  --sans:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --wrap:1180px; --pad:clamp(20px,5vw,48px); --gap:clamp(64px,10vw,128px);
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--ivory);color:var(--charcoal);font:17px/1.7 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.08;margin:0;letter-spacing:-.005em}
+h1{font-size:clamp(46px,7vw,84px)}
+h2{font-size:clamp(36px,5vw,56px)}
+h3{font-size:24px;font-weight:600}
+p{margin:0 0 1.1em}
+a{color:inherit}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--pad)}
+.eyebrow{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--olive-ink);margin:0 0 18px;font-weight:500}
+.lede{font-family:var(--serif);font-style:italic;font-size:clamp(22px,2.4vw,27px);line-height:1.35;margin:18px 0 22px}
+.btn{display:inline-block;background:var(--olive-deep);color:var(--ivory);text-decoration:none;font:500 16px/1 var(--sans);letter-spacing:.02em;padding:18px 30px;border-radius:6px;transition:background .2s}
+.btn:hover{background:#4b543c}
+.btn:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var(--terracotta);outline-offset:3px}
+.photo{border-radius:20px;overflow:hidden;background:var(--sand)}
+.photo img{width:100%;height:100%;object-fit:cover}
+section{padding:var(--gap) 0}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(36px,6vw,88px);align-items:center}
+
+/* Draft-only helpers: delete .draft-note and .ph styling before launch */
+.draft-note{background:var(--charcoal);color:var(--ivory);font-size:13px;text-align:center;padding:9px var(--pad);line-height:1.5}
+.ph{background:linear-gradient(transparent 62%,rgba(168,190,207,.55) 62%);font-style:italic}
+.ph-dark{background:linear-gradient(transparent 62%,rgba(168,190,207,.35) 62%);font-style:italic}
+
+/* Header */
+header{position:sticky;top:0;z-index:10;background:rgba(243,237,227,.92);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid rgba(52,52,47,.08)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:500 17px/1 var(--sans);letter-spacing:.16em}
+.brand svg{width:26px;height:26px;flex:none}
+nav{display:flex;gap:clamp(16px,3vw,36px);font-size:15px}
+nav a{text-decoration:none;padding:10px 0;border-bottom:1px solid transparent}
+nav a:hover{border-color:var(--terracotta)}
+
+/* 1 Hero */
+.hero{padding:clamp(48px,8vw,104px) 0 clamp(64px,9vw,112px)}
+.hero .split{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr)}
+.hero .body{max-width:30em;font-size:18px}
+.values{font-size:14px;letter-spacing:.08em;color:var(--olive-ink);margin-top:28px}
+.hero .photo{aspect-ratio:4/5;max-width:500px;justify-self:end;width:100%}
+.hero .photo img{object-position:50% 30%}
+
+/* Transition band */
+.band{height:clamp(220px,34vw,440px);overflow:hidden}
+.band img{width:100%;height:100%;object-fit:cover;object-position:50% 55%}
+
+/* 2 About */
+.about{background:var(--sand)}
+.about .split{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)}
+.about .photo{aspect-ratio:4/5;max-width:480px;width:100%}
+.about .photo img{object-position:50% 25%}
+.rule{width:64px;height:2px;background:var(--terracotta);border:0;margin:26px 0 30px}
+.about p{max-width:34em}
+.about .first{font-family:var(--serif);font-size:clamp(24px,2.5vw,29px);line-height:1.4}
+
+/* 3 Approach */
+.approach .intro{max-width:36em;margin:22px 0 48px;font-size:18px}
+.steps{list-style:none;margin:0;padding:0}
+.steps li{display:grid;grid-template-columns:56px minmax(0,1fr);gap:8px 12px;padding:26px 0;border-bottom:1px solid var(--sand)}
+.steps li:first-child{border-top:1px solid var(--sand)}
+.steps .n{font-family:var(--serif);font-size:30px;line-height:1;color:var(--olive)}
+.steps h3{font-size:28px;margin-bottom:8px}
+.steps p{margin:0;font-size:16px}
+.approach .photo{aspect-ratio:4/5;max-width:460px;justify-self:end;width:100%}
+
+/* 4 What brings you here */
+.brings{background:var(--olive-deep);color:var(--ivory)}
+.brings .split{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr)}
+.brings .photo{aspect-ratio:3/4;max-width:440px;width:100%;background:#4b543c}
+.brings .lede{color:#E6DECF}
+.checks{list-style:none;margin:30px 0 0;padding:0;display:grid;gap:4px}
+.checks li{display:flex;align-items:baseline;gap:16px;font-size:19px;padding:12px 0;border-bottom:1px solid rgba(243,237,227,.18)}
+.checks li:last-child{border-bottom:0}
+.checks svg{width:18px;height:18px;flex:none;transform:translateY(3px)}
+
+/* 5 Safety */
+.safety-head{text-align:center;max-width:40em;margin:0 auto 52px}
+.safety-head .lede{margin-bottom:0}
+.safety-grid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:clamp(32px,5vw,64px);align-items:stretch}
+.items{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 36px;align-content:start}
+details{border-bottom:1px solid var(--sand)}
+summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:16px;padding:22px 0;min-height:44px;font-family:var(--serif);font-size:23px;font-weight:600;line-height:1.2}
+summary::-webkit-details-marker{display:none}
+summary .ico{width:30px;height:30px;flex:none;color:var(--olive)}
+summary .plus{margin-left:auto;width:16px;height:16px;flex:none;position:relative}
+summary .plus::before,summary .plus::after{content:"";position:absolute;left:0;top:7px;width:16px;height:1.5px;background:var(--olive);transition:transform .25s}
+summary .plus::after{transform:rotate(90deg)}
+details[open] summary .plus::after{transform:rotate(0)}
+details p{margin:0 0 22px 46px;font-size:16px}
+.tall{border-radius:20px;overflow:hidden;min-height:420px}
+.tall img{width:100%;height:100%;object-fit:cover;object-position:62% 50%}
+
+/* 6 First step */
+.first-step{background:var(--sand)}
+.first-step .split{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)}
+.first-step .photo{aspect-ratio:4/5;max-width:470px;width:100%}
+.first-step .photo img{object-position:50% 20%}
+.first-step .lede{margin-top:20px}
+.first-step p{max-width:28em;font-size:18px}
+.first-step .btn{margin-top:14px}
+
+/* Footer */
+footer{background:var(--charcoal);color:var(--ivory);padding:72px 0 40px;text-align:center}
+footer .leaf{width:34px;height:34px;margin:0 auto 16px;color:#B5BA9F}
+footer .name{font:500 22px/1 var(--sans);letter-spacing:.18em}
+footer .sub{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:#C9C3B6;margin:12px 0 30px}
+.flinks{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 26px;font-size:15px;margin-bottom:30px}
+.flinks a{text-decoration:none;padding:8px 0;border-bottom:1px solid transparent}
+.flinks a:hover{border-color:var(--sand)}
+.contact{font-size:15px;color:#E6DECF;margin-bottom:34px}
+.legal{max-width:46em;margin:0 auto;font-size:13px;line-height:1.65;color:#B9B3A6;border-top:1px solid rgba(243,237,227,.14);padding-top:28px}
+.legal p{margin:0 0 .9em}
+
+/* Responsive */
+@media(max-width:860px){
+  .split,.hero .split,.about .split,.brings .split,.first-step .split{grid-template-columns:minmax(0,1fr)}
+  .hero .photo,.approach .photo{justify-self:start;order:-1;max-width:520px}
+  .approach .photo{order:0}
+  .safety-grid{grid-template-columns:minmax(0,1fr)}
+  .tall{min-height:0;height:220px;order:-1}
+  .tall img{object-position:50% 40%}
+  .items{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:520px){
+  body{font-size:16px}
+  .brand{font-size:14px;letter-spacing:.12em}
+  .brand svg{width:22px;height:22px}
+  nav{gap:14px;font-size:14px}
+  .btn{display:block;text-align:center}
+  summary{font-size:21px}
+  details p{margin-left:0}
+}
+</style>
+</head>
+<body>
+
+<div class="draft-note">Draft for review. Highlighted text in italics is placeholder copy that Leo will replace with his own words.</div>
+
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="Leo Teles, home">
+      <svg viewBox="0 0 48 48" fill="none" stroke="#777F63" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M23 45C22 33 24 22 31 9"/><path d="M23.5 33c-6-.5-12-4-14.5-10 6.5-.5 12.5 3 14.5 10z"/><path d="M24.5 24c-2-6-1-12 4-16 2.5 6 .5 12-4 16z"/><path d="M27 19c3-5 8-7 14-6-2.5 5-8 7.5-14 6z"/><path d="M24 39c4-5 9-7 15-6-3 5-9 7-15 6z"/></svg>
+      LEO TELES
+    </a>
+    <nav aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#approach">Approach</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 1. A Journey Within -->
+  <section class="hero">
+    <div class="wrap split">
+      <div>
+        <p class="eyebrow">Psychedelic Guidance</p>
+        <h1>A Journey Within</h1>
+        <p class="lede">Connection · Awareness · Transformation</p>
+        <p class="body">Reconnecting with yourself. Exploring your inner wisdom. Discovering new possibilities for living.</p>
+        <a class="btn" href="#contact">Schedule a Discovery Call</a>
+      </div>
+      <div class="photo"><img src="images/leo-hero-sunset.webp" width="584" height="640" alt="Leo Teles smiling outdoors at sunset, wearing a dark green sweater"></div>
+    </div>
+  </section>
+
+  <!-- Transition -->
+  <div class="band" role="img" aria-label="Golden desert mountains fading into haze">
+    <img src="images/nature-desert.webp" width="1206" height="769" alt="" loading="lazy">
+  </div>
+
+  <!-- 2. About Me -->
+  <section class="about" id="about">
+    <div class="wrap split">
+      <div class="photo"><img src="images/leo-about-pink.webp" width="584" height="640" alt="Portrait of Leo Teles smiling warmly in a pink T-shirt" loading="lazy"></div>
+      <div>
+        <p class="eyebrow">About Me</p>
+        <h2>My Journey, My Healing, My Calling</h2>
+        <hr class="rule">
+        <p class="first">I am a Brazilian-born immigrant, a queer person of color, a counselor, a psychedelic guide, and a human being continually learning what it means to live authentically.</p>
+        <p><span class="ph">This is where Leo's own story continues: where he comes from, what led him to this work, and what he has learned along the way.</span></p>
+        <p><span class="ph">A second short paragraph can describe what he hopes people feel when they work with him.</span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. How I Work -->
+  <section class="approach" id="approach">
+    <div class="wrap split">
+      <div>
+        <h2>Walking Alongside You</h2>
+        <p class="intro">My role is not to provide you with answers, but to accompany you as you discover your own.</p>
+        <ol class="steps">
+          <li><span class="n">01</span><div><h3>Preparation</h3><p><span class="ph">A short description of how Leo and a client get to know each other and prepare before the journey.</span></p></div></li>
+          <li><span class="n">02</span><div><h3>The Journey</h3><p><span class="ph">A short description of what Leo offers during the experience itself.</span></p></div></li>
+          <li><span class="n">03</span><div><h3>Integration</h3><p><span class="ph">A short description of how Leo supports clients afterward in making sense of what came up.</span></p></div></li>
+        </ol>
+      </div>
+      <div class="photo"><img src="images/nature-stones.webp" width="900" height="877" alt="Three smooth stones stacked on a wooden surface beside folded linen and an olive sprig" loading="lazy"></div>
+    </div>
+  </section>
+
+  <!-- 4. What Brings You Here? -->
+  <section class="brings">
+    <div class="wrap split">
+      <div class="photo"><img src="images/nature-olive-leaves.webp" width="800" height="1170" alt="Olive branch with leaves in soft sunlight" loading="lazy"></div>
+      <div>
+        <h2>What Brings You Here?</h2>
+        <p class="lede">Exploring the possibility of transformation.</p>
+        <ul class="checks">
+          <li><svg viewBox="0 0 20 20" fill="none" stroke="#D4C1AA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 10.5l4 4 9-9"/></svg>Healing and self-discovery</li>
+          <li><svg viewBox="0 0 20 20" fill="none" stroke="#D4C1AA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 10.5l4 4 9-9"/></svg>Identity and belonging</li>
+          <li><svg viewBox="0 0 20 20" fill="none" stroke="#D4C1AA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 10.5l4 4 9-9"/></svg>Grief and life transitions</li>
+          <li><svg viewBox="0 0 20 20" fill="none" stroke="#D4C1AA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 10.5l4 4 9-9"/></svg>Meaning and connection</li>
+          <li><svg viewBox="0 0 20 20" fill="none" stroke="#D4C1AA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 10.5l4 4 9-9"/></svg>Emotional awareness</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Your Safety, Your Journey -->
+  <section class="safety">
+    <div class="wrap">
+      <div class="safety-head">
+        <h2>Your Safety, Your Journey</h2>
+        <p class="lede">A foundation of trust, care, and integrity.</p>
+      </div>
+      <div class="safety-grid">
+        <div class="items">
+          <details>
+            <summary><svg class="ico" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 3l10 4v8c0 7-4.5 11.5-10 14C10.5 26.5 6 22 6 15V7z"/><path d="M11.5 16l3 3 6-6.5"/></svg>Safety &amp; Eligibility<span class="plus"></span></summary>
+            <p><span class="ph">Leo's words on how he decides together with each person whether this work is a good fit, and what is asked before beginning.</span></p>
+          </details>
+          <details>
+            <summary><svg class="ico" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h5l6 3.5c1.5.8 3.2.8 4.6 0L29 18c-.8-1.6-2.6-2.2-4.2-1.4L19 19.5"/><path d="M8 18.5l4-2.5h5.5a1.8 1.8 0 010 3.5H13"/><path d="M21 13.5s-5-3-5-6.3A2.7 2.7 0 0121 5.6a2.7 2.7 0 015 1.6c0 3.3-5 6.3-5 6.3z"/></svg>Autonomy &amp; Consent<span class="plus"></span></summary>
+            <p><span class="ph">Leo's words on informed consent and on each person's right to make their own choices at every step.</span></p>
+          </details>
+          <details>
+            <summary><svg class="ico" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="14" width="18" height="14" rx="2.5"/><path d="M11 14v-3.5a5 5 0 0110 0V14"/><circle cx="16" cy="20" r="1.6"/><path d="M16 21.6V24"/></svg>Privacy &amp; Confidentiality<span class="plus"></span></summary>
+            <p><span class="ph">Leo's words on how personal information and conversations are kept private, and any limits to confidentiality.</span></p>
+          </details>
+          <details>
+            <summary><svg class="ico" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 27S4 19.5 4 11.5A6 6 0 0116 8.6a6 6 0 0112 2.9C28 19.5 16 27 16 27z"/><path d="M10 14.5l3.5-3 3 2.2 2.5-2 3 2.8"/><path d="M13.5 17.5l2 2 2-2"/></svg>Ethical Boundaries<span class="plus"></span></summary>
+            <p><span class="ph">Leo's words on the professional and personal boundaries he keeps with every client.</span></p>
+          </details>
+          <details>
+            <summary><svg class="ico" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 28V15"/><path d="M16 17c-5 0-8.5-3-9-8 5 0 8.5 3 9 8z"/><path d="M16 15c.5-5 4-8 9-8-.5 5-4 8-9 8z"/><path d="M10 28h12"/></svg>Preparation &amp; Integration<span class="plus"></span></summary>
+            <p><span class="ph">Leo's words on the support offered before and after, and why both matter.</span></p>
+          </details>
+          <details>
+            <summary><svg class="ico" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 5v22"/><path d="M10 27h12"/><path d="M6 9h20"/><path d="M8.5 9L4.5 17a4 4 0 008 0z"/><path d="M23.5 9l-4 8a4 4 0 008 0z"/></svg>Scope of Services<span class="plus"></span></summary>
+            <p><span class="ph">Leo's words on what his services include and what they do not include.</span></p>
+          </details>
+        </div>
+        <div class="tall"><img src="images/nature-linen-curtains.webp" width="1000" height="950" alt="Sunlight through linen curtains falling on a quiet room with a wooden chair" loading="lazy"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Taking the First Step -->
+  <section class="first-step" id="contact">
+    <div class="wrap split">
+      <div class="photo"><img src="images/leo-first-step.webp" width="900" height="985" alt="Leo Teles smiling with both hands over his heart, wearing a light-blue T-shirt" loading="lazy"></div>
+      <div>
+        <h2>Taking the First Step</h2>
+        <p class="lede">Every journey begins with a connection.</p>
+        <p>An initial video discovery call is an opportunity to meet, connect and explore what brings you here.</p>
+        <a class="btn" href="#booking" title="Booking link to come">Schedule a Discovery Call</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <svg class="leaf" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M23 45C22 33 24 22 31 9"/><path d="M23.5 33c-6-.5-12-4-14.5-10 6.5-.5 12.5 3 14.5 10z"/><path d="M24.5 24c-2-6-1-12 4-16 2.5 6 .5 12-4 16z"/><path d="M27 19c3-5 8-7 14-6-2.5 5-8 7.5-14 6z"/><path d="M24 39c4-5 9-7 15-6-3 5-9 7-15 6z"/></svg>
+    <div class="name">LEO TELES</div>
+    <div class="sub">Psychedelic Guidance</div>
+    <div class="flinks">
+      <a href="#contact">Contact</a>
+      <a href="#legal">Privacy Policy</a>
+      <a href="#legal">Terms of Service</a>
+      <a href="#legal">Professional Disclosures</a>
+    </div>
+    <p class="contact"><span class="ph-dark">Contact email and location to come</span></p>
+    <div class="legal" id="legal">
+      <p><span class="ph-dark">Professional disclosures will go here, in Leo's own words and reviewed by him, along with links to the full privacy policy and terms of service.</span></p>
+      <p>© 2026 Leo Teles. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
